@@ -5,6 +5,7 @@ export function addTask(tasks, title) {
 
 export function completeTask(tasks, id) {
   const task = tasks.find((t) => t.id === id);
+  if (!task) throw new Error(`No task with id ${id}`);
   task.done = true;
   return tasks;
 }

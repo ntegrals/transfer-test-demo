@@ -10,3 +10,7 @@ test('adds tasks with increasing ids', () => {
 test('completes a task', () => {
   assert.equal(completeTask(addTask([], 'one'), 1)[0].done, true);
 });
+
+test('rejects an unknown id', () => {
+  assert.throws(() => completeTask([], 99), /No task with id 99/);
+});
