@@ -1,6 +1,6 @@
-export function addTask(tasks, title) {
+export function addTask(tasks, title, due = null) {
   const id = tasks.reduce((max, t) => Math.max(max, t.id), 0) + 1;
-  return [...tasks, { id, title, done: false }];
+  return [...tasks, { id, title, due, done: false }];
 }
 
 export function completeTask(tasks, id) {
