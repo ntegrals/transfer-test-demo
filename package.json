@@ -1,0 +1,10 @@
+{
+  "name": "transfer-test-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dummy project for testing a GitHub repository transfer",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
