@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { addTask, completeTask } from '../src/tasks.js';
+import { addTask, completeTask, removeTask } from '../src/tasks.js';
 
 test('adds tasks with increasing ids', () => {
   const tasks = addTask(addTask([], 'one'), 'two');
@@ -13,4 +13,8 @@ test('completes a task', () => {
 
 test('rejects an unknown id', () => {
   assert.throws(() => completeTask([], 99), /No task with id 99/);
+});
+
+test('removes a task', () => {
+  assert.deepEqual(removeTask(addTask([], 'one'), 1), []);
 });

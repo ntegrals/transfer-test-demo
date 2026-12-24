@@ -9,3 +9,7 @@ export function completeTask(tasks, id) {
   task.done = true;
   return tasks;
 }
+
+export function removeTask(tasks, id) {
+  return tasks.filter((t) => t.id !== id);
+}
