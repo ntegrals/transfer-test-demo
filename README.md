@@ -9,6 +9,7 @@ A tiny command-line task list.
     node cli.js add "Buy milk"
     node cli.js list
     node cli.js done 1
+    node cli.js remove 1
 
 ## Tests
 
